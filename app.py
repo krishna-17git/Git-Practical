@@ -1,1 +1,1 @@
-print("Hello from Feature 1!")
+print("Hello GitHub! Conflict Resolved.")
